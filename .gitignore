@@ -1,0 +1,8 @@
+# Exclude local-only viewer and original syllabus PDF from GitHub main
+index.html
+Syllabus_13OF2025_10082026.pdf
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp
